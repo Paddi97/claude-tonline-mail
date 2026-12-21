@@ -1,5 +1,5 @@
 name: "T-Online Mail für Claude"
-version: "1.3.0"
+version: "1.3.1"
 slug: "tonline_mail"
 description: "Verbindet ein T-Online-Postfach (IMAP/SMTP) als MCP-Connector mit Claude"
 arch:
