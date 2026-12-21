@@ -141,6 +141,8 @@ class _Text(HTMLParser):
             self.href = None
         elif tag == "td":
             self.out.append(" ")
+        elif tag in ("p", "div", "tr", "li", "h1", "h2", "h3", "table"):
+            self.out.append("\n")
 
     def handle_data(self, data):
         if not self.skip:
